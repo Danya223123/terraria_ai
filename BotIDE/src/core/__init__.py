@@ -1,0 +1,1 @@
+# Core Terraria client components

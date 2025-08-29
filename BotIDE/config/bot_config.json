@@ -1,0 +1,35 @@
+{
+  "terraria": {
+    "server_ip": "127.0.0.1",
+    "server_port": 7777,
+    "player_name": "TerrAI_Bot",
+    "password": "",
+    "auto_connect": true
+  },
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-3.5-turbo",
+    "max_tokens": 150,
+    "temperature": 0.7,
+    "system_prompt": "Ты дружелюбный ИИ-бот в игре Terraria. Отвечай кратко и полезно."
+  },
+  "voice": {
+    "enabled": false,
+    "language": "ru-RU",
+    "energy_threshold": 4000,
+    "dynamic_energy_threshold": true
+  },
+  "memory": {
+    "database_path": "data/bot_memory.db",
+    "remember_players": true,
+    "learn_from_interactions": true,
+    "max_memory_entries": 10000
+  },
+  "behavior": {
+    "chat_response_chance": 0.7,
+    "help_players": true,
+    "explore_world": false,
+    "build_structures": false,
+    "combat_enabled": false
+  }
+}
